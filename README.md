@@ -14,13 +14,13 @@ Verfasst in **Schweizer Hochdeutsch (`de-CH`)** mit zweisprachigem DE/EN Abstrac
 doxtr build --clean --verify
 
 # Technik & Architektur (T&A eBook, oneside, Abb.-Legende unten, Redlichkeitserklärung)
-sphinx-build -b latex -D hslu_department=technik-architektur source build/ta-latex
+sphinx-build -b latex -D doxtr_theme_hslu_department=technik-architektur source build/ta-latex
 
 # Informatik (T&A-Basis, oneside, IEEE numerisch)
-sphinx-build -b latex -D hslu_department=informatik source build/inf-latex
+sphinx-build -b latex -D doxtr_theme_hslu_department=informatik source build/inf-latex
 
 # Ohne HSLU-Logo (strenge Studierendenabgabe)
-sphinx-build -b latex -D hslu_show_logo=0 source build/nologo-latex
+sphinx-build -b latex -D doxtr_theme_hslu_show_logo=0 source build/nologo-latex
 ```
 
 ## Plots neu erzeugen

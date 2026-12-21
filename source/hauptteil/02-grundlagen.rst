@@ -24,7 +24,7 @@ Formale Vorgaben aller sechs HSLU-Departemente
 ----------------------------------------------
 
 Das Paket ``doxtr-theme-hslu`` bündelt die formalen Vorgaben der sechs
-HSLU-Departemente über den zentralen Konfigurationsschalter ``hslu_department``.
+HSLU-Departemente über den zentralen Konfigurationsschalter ``doxtr_theme_hslu_department``.
 :numref:`tab-departemente` stellt die sechs vordefinierten Profile gegenüber.
 
 .. _tab-departemente:
@@ -94,8 +94,9 @@ HSLU-Departemente über den zentralen Konfigurationsschalter ``hslu_department``
    :adapted:
 
 Über den Basisschalter hinaus lassen sich sämtliche Einzelparameter — etwa
-``hslu_show_logo``, ``hslu_citation_style``, ``hslu_print_mode``,
-``hslu_figure_caption_position``, ``hslu_margins`` oder ``hslu_line_spacing`` —
+``doxtr_theme_hslu_show_logo``, ``doxtr_theme_hslu_citation_style``,
+``doxtr_theme_hslu_print_mode``, ``doxtr_theme_hslu_figure_caption_position``,
+``doxtr_theme_hslu_margins`` oder ``doxtr_theme_hslu_line_spacing`` —
 gezielt in ``conf.py`` übersteuern (siehe Anhang A).
 
 .. note::
@@ -104,7 +105,7 @@ gezielt in ``conf.py`` übersteuern (siehe Anhang A).
    offizielle Logo der HSLU W bzw. T&A bei studentischen Prüfungsarbeiten nicht
    verwendet werden :cite:`bendel2023,arnold2019`. In ``doxtr-theme-hslu`` ist das
    Standardlogo für digitale Handbücher und Dokumentationen aktiviert und kann mit
-   ``hslu_show_logo = False`` vollständig ausgeblendet oder über ``html_logo`` bzw.
+   ``doxtr_theme_hslu_show_logo = False`` vollständig ausgeblendet oder über ``html_logo`` bzw.
    ``latex_logo`` durch ein eigenes Logo ersetzt werden.
 
 Zitierstandards, Rechtsquellen und KI-Deklaration
@@ -192,7 +193,7 @@ Verständlichkeitskonzept** nach Langer, Schulz von Thun und Tausch :cite:`lange
 
 .. important::
 
-   **Schweizer Hochdeutsch (`de-CH`):** Gemäss dem Leitfaden der Schweizerischen
+   **Schweizer Hochdeutsch (de-CH):** Gemäss dem Leitfaden der Schweizerischen
    Bundeskanzlei :cite:`bk2018rechtschreibung` wird das deutsche Eszett (U+00DF,
    Scharf-s) in sämtlichen schweizerischen Hochschultexten konsequent durch
    Doppel-``ss`` ersetzt (z. B. *gross*, *Massnahme*, *Fliesskommazahl*, *sinngemäss*).

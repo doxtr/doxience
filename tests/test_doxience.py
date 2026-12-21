@@ -70,3 +70,10 @@ def test_all_paired_plots_exist() -> None:
         dark = PLOTS / f"{stem}_dark.png"
         assert light.is_file() and light.stat().st_size > 5_000, f"Missing/empty {light}"
         assert dark.is_file() and dark.stat().st_size > 5_000, f"Missing/empty {dark}"
+
+
+def test_dark_mode_plot_ink_and_rst_typography() -> None:
+    plot_script = (ROOT / "scripts" / "generate_plots.py").read_text(encoding="utf-8")
+    assert '"#0F141C" if dark else "#FFFFFF"' in plot_script
+    grundlagen = (SOURCE / "hauptteil" / "02-grundlagen.rst").read_text(encoding="utf-8")
+    assert "(`de-CH`)" not in grundlagen

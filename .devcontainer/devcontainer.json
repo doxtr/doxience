@@ -1,6 +1,6 @@
 {
   "name": "doxience",
-  "image": "docker.io/doxtr/reactor:0.1.30",
+  "image": "docker.io/doxtr/reactor:0.1.31",
   "forwardPorts": [8008],
   "containerEnv": {
     "TZ": "Europe/Zurich"

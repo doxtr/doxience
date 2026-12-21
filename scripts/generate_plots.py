@@ -330,12 +330,13 @@ def plot_soziale_arbeit_likert(dark: bool) -> None:
     # Center around neutral midpoint
     left_offset = data[:, 0] + data[:, 1] + data[:, 2] / 2.0
     starts = -left_offset
+    bar_txt_color = "#0F141C" if dark else "#FFFFFF"
     for col_idx in range(5):
         widths = data[:, col_idx]
         ax.barh(y, widths, left=starts, color=colors[col_idx], edgecolor=p["bg"], height=0.62, label=labels[col_idx])
         for row_idx, w_val in enumerate(widths):
             if w_val >= 8:
-                ax.text(starts[row_idx] + w_val / 2, row_idx, f"{w_val}%", va="center", ha="center", fontsize=7.5, color="#FFFFFF", fontweight="bold")
+                ax.text(starts[row_idx] + w_val / 2, row_idx, f"{w_val}%", va="center", ha="center", fontsize=7.5, color=bar_txt_color, fontweight="bold")
         starts = starts + widths
 
     ax.axvline(0, color=p["fg"], linewidth=1.0)
@@ -402,8 +403,30 @@ def plot_dfk_farb_kontrast(dark: bool) -> None:
     fig = go.Figure()
     fig.add_trace(go.Bar(name="Hellmodus (vs. #FFFFFF)", x=depts, y=light_cr, marker_color=p["dfk"]))
     fig.add_trace(go.Bar(name="Dunkelmodus (vs. #0F141C)", x=depts, y=dark_cr, marker_color=p["w"]))
-    fig.add_hline(y=4.5, line_dash="dash", line_color=p["ta"], annotation_text="WCAG AA (4.5:1)", annotation_position="top left")
-    fig.add_hline(y=7.0, line_dash="dot", line_color=p["inf"], annotation_text="WCAG AAA (7.0:1)", annotation_position="top right")
+    fig.add_hline(
+        y=4.5,
+        line_dash="dash",
+        line_color=p["ta"],
+        annotation_text="WCAG AA (4.5:1)",
+        annotation_position="top left",
+        annotation_bgcolor=p["bg"],
+        annotation_bordercolor=p["ta"],
+        annotation_borderwidth=1,
+        annotation_borderpad=3,
+        annotation_font_color=p["fg"],
+    )
+    fig.add_hline(
+        y=7.0,
+        line_dash="dot",
+        line_color=p["inf"],
+        annotation_text="WCAG AAA (7.0:1)",
+        annotation_position="top right",
+        annotation_bgcolor=p["bg"],
+        annotation_bordercolor=p["inf"],
+        annotation_borderwidth=1,
+        annotation_borderpad=3,
+        annotation_font_color=p["fg"],
+    )
     fig.update_layout(
         title="WCAG-Kontrastverhältnisse der sechs HSLU-Departementsakzente",
         yaxis_title="Kontrastverhältnis (:1)",

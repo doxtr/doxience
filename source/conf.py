@@ -31,13 +31,13 @@ templates_path = ["_templates"]
 exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
 
 # -- HSLU Department Preset & Metadata ---------------------------------------
-hslu_department = "wirtschaft"  # Override via -D hslu_department=...
-hslu_show_logo = True           # Override via -D hslu_show_logo=0 for strict submission
-hslu_enforce_hierarchy = "warn"
-hslu_explicit_toc = True
+doxtr_theme_hslu_department = "wirtschaft"  # Override via -D doxtr_theme_hslu_department=...
+doxtr_theme_hslu_show_logo = True           # Override via -D doxtr_theme_hslu_show_logo=0 for strict submission
+doxtr_theme_hslu_enforce_hierarchy = "warn"
+doxtr_theme_hslu_explicit_toc = True
 doxtr_image_exclude_patterns = ["hslu_logo_*.png", "*_dark.png"]
 
-hslu_document_meta = {
+doxtr_theme_hslu_document_meta = {
     "title": "Wissenschaftliches Arbeiten und Schreiben an der Hochschule Luzern",
     "subtitle": "Praxishandbuch nach Eulenskript 2023 und T&A-Leitfaden mit fachspezifischen Visualisierungen",
     "program": "Master of Science / Departementsübergreifender Leitfaden",
@@ -112,6 +112,9 @@ tikz_proc_suite = "ImageMagick"
 tikz_latex_preamble = r"""
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.18}
+\pgfplotsset{every axis legend/.append style={fill=none, text=., draw=.!50}}
+\definecolor{hsluCurveA}{HTML}{2563EB}
+\definecolor{hsluCurveB}{HTML}{DC2626}
 """
 tikz_transparent = True
 

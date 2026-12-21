@@ -87,9 +87,9 @@ Für exakte Vektorgrafiken im LaTeX-Satz (ohne Pixelartefakte im Druck) lässt s
      legend pos=north east,
      domain=0:12, samples=60,
    ]
-     \addplot[thick, blue] {60*exp(-0.25*x)};
+     \addplot[thick, hsluCurveA] {60*exp(-0.25*x)};
      \addlegendentry{Standarddämmung ($k=0.25$)}
-     \addplot[thick, red, dashed] {60*exp(-0.12*x)};
+     \addplot[thick, hsluCurveB, dashed] {60*exp(-0.12*x)};
      \addlegendentry{Minergie-P ($k=0.12$)}
    \end{axis}
 

@@ -27,13 +27,13 @@ Duplikation.
 
    # Profil wählen: wirtschaft | technik-architektur | informatik |
    #                soziale-arbeit | design-film-kunst | musik
-   hslu_department = "technik-architektur"
+   doxtr_theme_hslu_department = "technik-architektur"
 
    # Optionale Einzel-Überschreibungen:
-   hslu_citation_style = "din"          # apa7 | din | ieee
-   hslu_show_logo = False               # True (Standard) oder False für Abgaben
-   hslu_margins = {"left": "30mm"}      # Einzelne Ränder anpassen
-   hslu_line_spacing = 1.4
+   doxtr_theme_hslu_citation_style = "din"          # apa7 | din | ieee
+   doxtr_theme_hslu_show_logo = False               # True (Standard) oder False für Abgaben
+   doxtr_theme_hslu_margins = {"left": "30mm"}      # Einzelne Ränder anpassen
+   doxtr_theme_hslu_line_spacing = 1.4
 
 Vollständige Datentabelle (BFS-Muster)
 --------------------------------------

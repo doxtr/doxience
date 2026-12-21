@@ -28,7 +28,7 @@ Visualisierungen (``seed = 42``) aus allen sechs Fachbereichen exemplarisch vali
 1. **Einheitliche Struktur:** Die verbindliche Dreiteilung in *Orientierungsteil*
    (unnummeriert), *Hauptteil* (arabisch dezimal nummeriert, max. vier Stufen) und
    *Dokumentationsteil* (unnummeriert, Anhang alphabetisch) wird automatisiert erzwungen.
-2. **Konfigurierbarer Umschalter:** Über ``hslu_department`` in ``conf.py`` lassen sich
+2. **Konfigurierbarer Umschalter:** Über ``doxtr_theme_hslu_department`` in ``conf.py`` lassen sich
    Seitenränder, Druckmodus (``twoside`` / ``oneside``), Zeilenabstand, Zitierstil
    (``apa7`` / ``din`` / ``ieee``), Bildlegenden-Position, Logo-Darstellung und
    Erklärungstyp konsistent umschalten.
