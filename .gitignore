@@ -1,0 +1,10 @@
+master-repo/
+.pi/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+_build/
+.doto/
+.venv/
+venv/

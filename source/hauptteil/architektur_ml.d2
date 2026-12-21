@@ -1,0 +1,19 @@
+direction: right
+
+data: "Rohdaten\n(CSV / Sensor / Survey)" {
+  shape: cylinder
+}
+prep: "Vorverarbeitung\n(Bereinigung & Split)" {
+  shape: rectangle
+}
+model: "Modellierung\n(LogReg / Random Forest)" {
+  shape: hexagon
+}
+eval: "Evaluation\n(ROC, AUC, Matrix)" {
+  shape: rectangle
+}
+report: "Publikation\n(HTML / EPUB / PDF)" {
+  shape: document
+}
+
+data -> prep -> model -> eval -> report

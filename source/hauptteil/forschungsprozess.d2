@@ -1,0 +1,31 @@
+direction: right
+
+quell: "Quellen & Daten\n(CSV, BibTeX, Python)" {
+  shape: cylinder
+}
+
+rst: "reStructuredText\n(Eulenskript-Struktur)" {
+  shape: document
+}
+
+engine: "Doxtr Build Engine\n(Sphinx + doxtr-theme-hslu)" {
+  shape: rectangle
+}
+
+pdf: "PDF (LuaLaTeX)\ntwoside / oneside" {
+  shape: page
+}
+
+html: "HTML5\nHell & Dunkel + Suche" {
+  shape: page
+}
+
+epub: "EPUB3\nAdaptiv + Cover" {
+  shape: page
+}
+
+quell -> rst: "einbinden & zitieren"
+rst -> engine: "sphinx-build"
+engine -> pdf: "A4 Druck / Archiv"
+engine -> html: "Web-Publikation"
+engine -> epub: "E-Reader"

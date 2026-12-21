@@ -1,0 +1,85 @@
+[project]
+name = "doxience"
+version = "0.1.0"
+source_dir = "source"
+build_dir = "build"
+latex_name = "doxience"
+
+[html]
+theme = "doxtr_hslu"
+downloads_subdir = "_static/downloads"
+nojekyll = true
+
+[pdf]
+light = true
+dark = true
+light_filename = "doxience-light.pdf"
+dark_filename = "doxience-dark.pdf"
+copy_to_html_downloads = true
+
+[epub]
+enabled = true
+theme = "doxtr_epub_hslu"
+filename = "doxience.epub"
+auto = true
+light = true
+dark = true
+light_filename = "doxience-light.epub"
+dark_filename = "doxience-dark.epub"
+copy_to_html_downloads = true
+validate_xml = true
+
+[verify]
+required_html_pages = [
+  "index.html",
+  "orientierung/management-summary.html",
+  "orientierung/vorwort.html",
+  "orientierung/verzeichnisse.html",
+  "hauptteil/01-einleitung.html",
+  "hauptteil/02-grundlagen.html",
+  "hauptteil/03-methodik.html",
+  "hauptteil/04-ergebnisse-visualisierungen.html",
+  "hauptteil/05-diskussion-ausblick.html",
+  "dokumentation/literaturverzeichnis.html",
+  "dokumentation/anhang.html",
+  "dokumentation/erklaerung.html",
+]
+check_html_fonts = true
+check_epub_xml = true
+check_epub_fonts = true
+check_downloads = true
+min_html_font_urls = 12
+required_fonts = [
+  "LiberationSerif-Regular.ttf",
+  "LiberationSerif-Bold.ttf",
+  "LiberationSerif-Italic.ttf",
+  "LiberationSerif-BoldItalic.ttf",
+  "LiberationSans-Regular.ttf",
+  "LiberationSans-Bold.ttf",
+  "LiberationSans-Italic.ttf",
+  "LiberationSans-BoldItalic.ttf",
+  "IBMPlexMono-Regular.ttf",
+  "IBMPlexMono-Bold.ttf",
+  "IBMPlexMono-Italic.ttf",
+  "IBMPlexMono-BoldItalic.ttf",
+]
+
+[preview]
+page = "index"
+pdf_markers = [
+  "Wissenschaftliches Arbeiten und Schreiben",
+  "Management Summary",
+  "Einleitung",
+  "Eidesstattliche",
+]
+html_viewport_width = 1440
+html_viewport_height = 1800
+epub_viewport_width = 820
+epub_viewport_height = 1180
+device_scale_factor = 2.0
+
+[serve]
+default_backend = "auto"
+port = 8008
+host = "0.0.0.0"
+versions_dir = "build/versions"

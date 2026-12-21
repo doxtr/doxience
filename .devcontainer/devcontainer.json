@@ -1,0 +1,10 @@
+{
+  "name": "doxience",
+  "image": "docker.io/doxtr/reactor:0.1.30",
+  "forwardPorts": [8008],
+  "containerEnv": {
+    "TZ": "Europe/Zurich"
+  },
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/docs,type=bind",
+  "workspaceFolder": "/workspaces/docs"
+}
